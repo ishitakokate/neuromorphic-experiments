@@ -22,7 +22,7 @@ real-time synaptic weight change — a fundamental biological learning rule.
 Synthetic DVS event camera data generation and visualisation. Demonstrates 
 event-based sensing and builds a full pipeline from raw events to a spiking 
 neural network classifier — mirroring real neuromorphic hardware workflows.
-
+ 
 ### 04 — Balanced E/I STDP Memory Network
 A 500-neuron excitatory/inhibitory network with STDP learning. Explores E/I 
 balance, runaway excitation, sparse coding, and stochastic network behaviour. 
