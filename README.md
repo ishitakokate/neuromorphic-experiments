@@ -12,7 +12,7 @@ Actively maintained alongside undergraduate coursework — updated roughly weekl
 
 ### 01 — LIF Neuron Basics
 Leaky integrate-and-fire neuron model simulated in Brian2. Covers single neuron 
-dynamics, rate coding, and a 100-neuron synaptically connected network.
+dynamics, rate coding, and a 100-neuron synaptically connected network. 
 
 ### 02 — STDP Learning
 Spike-timing-dependent plasticity implemented between two neurons demonstrates 
